@@ -4,6 +4,10 @@ Daymark is a simple Todo management application built with Flutter. It allows us
 
 The goal of this project was to build a practical mobile application with a clean interface and working task management features.
 
+## Demo Video
+
+Watch the Daymark demo video: [Loom Video](https://www.loom.com/share/153bd0a3a97f4bc18009188f799317e2)
+
 ## Features
 
 - Add new tasks with a title.
