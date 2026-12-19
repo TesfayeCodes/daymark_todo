@@ -125,12 +125,6 @@ The TodoProvider handles adding, editing, completing, deleting, and restoring ta
 
 Currently, tasks are stored in memory. This means they are available while the application is running but are not permanently saved. Restarting the application resets the task data.
 
-## AI Usage
-
-AI tools were used for guidance during development, mainly to understand Flutter concepts, investigate errors, and improve parts of the implementation.
-
-I worked on building the application, integrating the different files, resolving errors, and testing the features throughout development.
-
 ## Running Analysis and Tests
 
 To check the project for issues:
